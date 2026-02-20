@@ -1,0 +1,16 @@
+# Ejecutables
+*.o
+ipc
+ipcRunner
+Ej1
+Ej2
+Ej3
+Ej4
+Ej21
+Ej22
+Ej31
+
+# Archivos temporales
+*~
+
+
